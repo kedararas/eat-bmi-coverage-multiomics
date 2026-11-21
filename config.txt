@@ -1,0 +1,5 @@
+# Locations used by every script (Python: scripts/config.py; R: scripts/config.R).
+# Leave a value empty to use the default folder inside the package (data/ and out/).
+# Relative paths are read relative to this folder. Environment variables of the same name take precedence.
+DATA_DIR =
+OUT_DIR =
