@@ -111,16 +111,16 @@ data/
 
 ## Run order
 
-`run_all.sh` runs every script in this order. Each script can also be run on its own once its inputs exist: `Rscript scripts/<name>.R` or `python3 scripts/<name>.py`. The numbers are labels, not the run order: script 94 runs before 99 and 99b, and 99b runs before 66 and 68.
+`run_all.sh` runs every script in this order. Each script can also be run on its own once its inputs exist: `Rscript scripts/<name>.R` or `python3 scripts/<name>.py`. The numbers are labels, not the run order: script 94 runs before 99 and 99b, and 99b runs before 66 and 68; 101 runs after 68.
 
 1. Donors, coverage and counts: 00, 00c, 02, 03, 05, 10, 11
 2. Transcriptome: 20, 20c, 21, 22, 23, 24, 27, 28, 28b, 29c, 29d
 3. Targeted and untargeted metabolome: 30, 31, 32, 33c, 34, 40, 41c
-4. Annotation, composition and lysophospholipids: 63, 65, 79, 94, 99b, 99, 64, 66, 67, 67b, 68
+4. Annotation, composition and lysophospholipids: 63, 65, 79, 94, 99b, 99, 64, 66, 67, 67b, 68, 101
 5. Manifest, replication, photographs and sensitivity analyses: 70, 70b, 80, 81, 82, 90, 96, 97
 6. Figures: 94b, 95, 95b
 
-Approximate run times on a 10-core laptop: under a minute for most scripts. About 5 to 30 minutes each for the permutation scripts (28b, 29c, 33c, 34, 41c, 64, 66, 67, 67b, 68, 80, 81, 82, 96, 97, 99b). A few minutes for 90 (classifier on the photographs) and for 95/95b (600 dpi figures).
+Approximate run times on a 10-core laptop: under a minute for most scripts. About 5 to 30 minutes each for the permutation scripts (28b, 29c, 33c, 34, 41c, 64, 66, 67, 67b, 68, 80, 81, 82, 96, 97, 99b, 101). A few minutes for 90 (classifier on the photographs) and for 95/95b (600 dpi figures).
 
 ## Reproducibility notes
 
@@ -171,6 +171,7 @@ Approximate run times on a 10-core laptop: under a minute for most scripts. Abou
 | `66_lysophospholipid_genes.R` | 11 lysophospholipid-handling genes vs coverage | Supporting Methods S6 |
 | `67_untargeted_normalisation_check.R`, `67b_raw_scale_then_log.R` | Processing-order variants of the untargeted coverage result | Figure S5E |
 | `68_untargeted_composition_adjustment.R` | Untargeted coverage result adjusted for sample intensity and adipocyte score | Figure S7E-F |
+| `101_metabolome_smith_procedure.R` | Metabolome and lipidome tests recomputed under the exposure-only, covariate-block and Smith permutation nulls | consistency check (conclusions unchanged) |
 | `70_sample_manifest.py` | Sample manifest: donors, samples, analysis sets | `sample_manifest.xlsx`; Figure 1C; Table 1 |
 | `70b_supplementary_donor_table.py` | De-identified donor table | Table S1 (Supplementary Data, donor metadata) |
 | `80_replication_GSE263644.R` | Replication in GSE263644 (epicardial and thymic fat) | Figure 3A, 3C |
