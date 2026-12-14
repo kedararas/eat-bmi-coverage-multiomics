@@ -1,0 +1,40 @@
+{
+  "title": "Analysis code: Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue",
+  "description": "Scripts behind every result, figure and table of the manuscript and its Supplementary Materials: transcriptome, targeted and untargeted metabolomics, lipidomics, epicardial fat coverage from photograph masks, replication in public cohorts, and figures. Inputs are the deposited data (GEO GSE334029; Metabolomics Workbench ST005210) and the public replication datasets; see README.",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit-license",
+  "creators": [
+    {
+      "name": "Aras, Kedar",
+      "affiliation": "ARAS Lab, University at Buffalo, State University of New York",
+      "orcid": "0000-0002-9898-1462"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.12.08.772409",
+      "relation": "isSupplementTo",
+      "scheme": "doi",
+      "resource_type": "publication-preprint"
+    },
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334029",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST005210",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ],
+  "keywords": [
+    "epicardial adipose tissue",
+    "body mass index",
+    "obesity",
+    "transcriptomics",
+    "metabolomics",
+    "lipidomics"
+  ]
+}
