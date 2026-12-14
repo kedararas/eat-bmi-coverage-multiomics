@@ -1,5 +1,7 @@
 # Analysis code: "Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue"
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25201734.svg)](https://doi.org/10.5281/zenodo.25201734)
+
 This package holds the scripts behind every result, figure and table of the manuscript and its Supplementary Materials (submitted to *Obesity*). It starts from the gene-count tables, the metabolomics core's workbooks, the XCMS feature tables, the coverage masks and the public replication data, and ends with the figures, Table 1 and Table S1.
 
 Licence: MIT (see `LICENSE`).
