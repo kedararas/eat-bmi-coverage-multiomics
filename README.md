@@ -1,8 +1,14 @@
 # Analysis code: "Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue"
 
-This package holds the scripts behind every result, figure and table of the manuscript and its Supplementary Materials (journal *Obesity*). It starts from the gene-count tables, the metabolomics core's workbooks, the XCMS feature tables, the coverage masks and the public replication data, and ends with the figures, Table 1 and Table S1.
+This package holds the scripts behind every result, figure and table of the manuscript and its Supplementary Materials (submitted to *Obesity*). It starts from the gene-count tables, the metabolomics core's workbooks, the XCMS feature tables, the coverage masks and the public replication data, and ends with the figures, Table 1 and Table S1.
 
 Licence: MIT (see `LICENSE`).
+
+## Preprint
+
+Aras KK, Richards K, Gupta S, Mircea AA, Rahnavard A, Crandall KA, Efimov I. Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue. *bioRxiv* 2026. doi:10.64898/2026.12.08.772409 ([bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.08.772409v1))
+
+Data: RNA-seq, GEO [GSE334029](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334029); metabolomics and lipidomics, Metabolomics Workbench [ST005210](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST005210).
 
 ## Software
 
