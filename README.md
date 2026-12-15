@@ -8,7 +8,7 @@ Licence: MIT (see `LICENSE`).
 
 ## Preprint
 
-Aras KK, Richards K, Gupta S, Mircea AA, Rahnavard A, Crandall KA, Efimov I. Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue. *bioRxiv* 2026. doi:10.64898/2026.12.08.772409 ([bioRxiv](https://www.biorxiv.org/content/10.64898/2026.12.08.772409v1))
+Aras KK, Richards K, Gupta S, Mircea AA, Rahnavard A, Crandall KA, Efimov I. Body mass index, but not epicardial fat coverage, is associated with the molecular state of human epicardial adipose tissue. *bioRxiv* 2026. [doi:10.64898/2026.12.08.772409](https://doi.org/10.64898/2026.12.08.772409)
 
 Data: RNA-seq, GEO [GSE334029](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334029); metabolomics and lipidomics, Metabolomics Workbench [ST005210](https://www.metabolomicsworkbench.org/data/DRCCMetadata.php?Mode=Study&StudyID=ST005210).
 
